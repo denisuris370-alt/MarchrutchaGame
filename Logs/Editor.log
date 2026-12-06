@@ -1,0 +1,2743 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 1608)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 13616)
+VBCSCompiler prewarm took 62.69 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/respin/6000.6.12f1-9a7125b7478e' branch; Version is '6000.6.12f1 (ab2f669eaf9f) revision 11218790'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Teacher" at "2026-12-06T05:20:47.4205373Z"
+OS: 'Windows 10  (10.0.19043) 64bit Professional' Language: 'ru' Physical Memory: 16273 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-06T05:20:47Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 6340, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.19.0'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-Teacher"
+[Licensing::IpcConnector] LicenseClient-Teacher channel disconnected successfully.
+[Licensing::IpcConnector] Channel LicenseClient-Teacher-1.19.0 doesn't exist
+[Licensing::Module] Successfully launched the LicensingClient (PId: 5868)
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Unity.exe
+-projectpath
+C:\Users\Teacher\Downloads\MarshrutkaUnity
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-licensingIpc
+LicenseClient-Teacher
+-hubSessionId
+2e05d345-f590-4548-b529-9ab30bdc2ec1
+-accessToken
+onedRxa_0yUuZkn5EnyKI1OGjuYqypPw8fXFTywR6AY005f
+Successfully changed project path to: C:\Users\Teacher\Downloads\MarshrutkaUnity
+C:/Users/Teacher/Downloads/MarshrutkaUnity
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [7860]  Target information:
+
+Player connection [7860]  * "[IP] 192.168.0.134 [Port] 55504 [Flags] 2 [Guid] 12044540 [EditorId] 12044540 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-MDRS7V7) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [7860]  * "[IP] 172.18.0.1 [Port] 55504 [Flags] 2 [Guid] 12044540 [EditorId] 12044540 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-MDRS7V7) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [7860] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [7860] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Teacher-1.19.0" at "2026-12-06T05:20:48.0996865Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 5868, path: "C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              7970f2d7a8ba408cb3e7129c47f56ce4
+  Correlation Id:          842f3d57f9dbc74eebcdd638b0e90089
+  External correlation Id: 6086079356761183351
+  Machine Id:              9EIxmWAe0uWzmYVbTFZSP3j3170=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Teacher-1.19.0" (connect: 0.45s, validation: 3.14s, handshake: 0.58s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Teacher-1.19.0-notifications" at "2026-12-06T05:20:51.8221374Z"
+[Licensing::Module] Connected to LicensingClient (PId: 5868, launch time: 0.02, total connection time: 4.17s)
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token onedRxa_0y...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 5774178551015-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.08
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 4.78s
+[Package Manager] Connected to IPC stream "Upm-13764" after 4.4 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: fb597052aaca203f09e2455e5d9433c9
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/Teacher/Downloads/MarshrutkaUnityUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.12f1 (ab2f669eaf9f)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Teacher/Downloads/MarshrutkaUnity/Assets
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) HD Graphics 4600 (ID=0x412)
+    Vendor:   Intel
+    VRAM:     2048 MB
+    Driver:   20.19.15.5171
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56764
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004802 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.100 seconds
+Domain Reload Profiling: 3982ms
+	BeginReloadAssembly (425ms)
+		CreateAndSetChildDomain (14ms)
+	RebuildCommonClasses (14ms)
+	RebuildNativeTypeToScriptingClass (59ms)
+	initialDomainReloadingComplete (224ms)
+	LoadAllAssembliesAndSetupDomain (1158ms)
+		LoadAssemblies (405ms)
+		TypeCache.Refresh (847ms)
+			TypeCache.ScanAssembly (800ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (2102ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (5ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (378ms)
+			ProcessInitializeOnLoadAttributes (343ms)
+			ProcessInitializeOnLoadMethodAttributes (783ms)
+			EditorAssembliesLoaded (4ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 40 packages:
+  Built-in packages:
+    com.unity.multiplayer.center@2.1.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.multiplayer.center@95d2d3515ad6)
+    com.unity.ugui@2.6.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.ugui@94a7352bff9c)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\Teacher\Downloads\MarshrutkaUnity\Library\PackageCache\com.unity.modules.hierarchycore)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.14 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/Teacher/Downloads/MarshrutkaUnity
+ExitCode: 0 Duration: 7s700ms
+[236/269    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[261/269    5s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\MarshrutkaGame.Hud.cs(164,13): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+[263/269    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 146 defines and 303 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[264/269    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 148 defines and 294 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[267/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[268/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (7.35 seconds), 6 items updated, 269 evaluated
+Total cache size 2269168
+Total cache size after purge 2269168, took 00:00:00.0377444
+Assets\Scripts\MarshrutkaGame.Hud.cs(164,13): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+AssetDatabase: script compilation time: 11.257875s
+Begin MonoManager ReloadAssembly
+'Assets/Scripts/MarshrutkaGame.Core.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/MarshrutkaGame.Scene.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/MarshrutkaGame.Hud.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.619 seconds
+Domain Reload Profiling: 3191ms
+	BeginReloadAssembly (902ms)
+		DisableScriptedObjects (137ms)
+		CreateAndSetChildDomain (143ms)
+	RebuildCommonClasses (29ms)
+	RebuildNativeTypeToScriptingClass (65ms)
+	initialDomainReloadingComplete (127ms)
+	LoadAllAssembliesAndSetupDomain (447ms)
+		LoadAssemblies (429ms)
+		TypeCache.Refresh (44ms)
+			TypeCache.ScanAssembly (31ms)
+		AnalyzeDomain (29ms)
+			BuildScriptInfoCaches (20ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1621ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (5ms)
+			InitializePlatformSupportModulesInManaged (12ms)
+			BeforeProcessingInitializeOnLoad (379ms)
+			ProcessInitializeOnLoadAttributes (270ms)
+			ProcessInitializeOnLoadMethodAttributes (145ms)
+			AfterProcessingInitializeOnLoad (35ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (77ms)
+Starting new worker id: 0 with log in C:/Users/Teacher/Downloads/MarshrutkaUnity/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=8941d4a61c57f2e4ea1edd7a528895c7): Total: 15.427 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2050 ms
+		Asset DB Callback time: managed=238 ms, native=156 ms
+		Scripting: domain reloads=1, domain reload time=1663 ms, compile time=11266 ms, other=52 ms
+		Project Asset Count: scripts=215, non-scripts=169
+		Asset File Changes: new=0, changed=2, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 154.160ms
+	ApplyChangesToAssetFolders: 1.727ms
+	Scan: 78.873ms
+	Collect global state as custom dependencies: 20.913ms
+	OnSourceAssetsModified: 1.728ms
+	CategorizeScriptCompilationAssets: 3.484ms
+	ProcessAssetsWithTransientArtifactChanges: 23.789ms
+	CategorizeAssets: 9.661ms
+	CompileScripts: 11265.912ms
+	ImportOutOfDateAssets: 1641.691ms (1622.232ms without children)
+		UnloadImportedAssets: 0.258ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.162ms
+		ImportSchedulerStart: 19.034ms
+	PostProcessAllAssets: 241.785ms
+		VCAutoAddAssetPostprocess 2.737ms
+		WindowTitlePostprocess 0.083ms
+		PostProcessCallbackCreateDeferredMaterials 0.082ms
+		MonoPostProcessAllAssets: 237.236ms
+			AssetPostprocessor.OnPostprocessAllAssets 71.937ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 25.368ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 25.093ms
+			AssetChangedListener.OnPostprocessAllAssets 20.889ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 20.508ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 4.930ms
+			SyncVS.PostprocessSyncProject 4.436ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.701ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.223ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 1.534ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 1.378ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.261ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.955ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.785ms
+			AssetEvents.OnPostprocessAllAssets 0.684ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.664ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.607ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.560ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.524ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.430ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.340ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.281ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.171ms
+	PostAssetChangesProfiler: 1.268ms
+	UnloadStreamsBegin: 4.612ms
+	GenerateScriptTypeHashes: 2.559ms
+	GenerateScriptTypeSerializationHashes: 5.005ms
+	Untracked: 1922.829ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.08 seconds
+Scanning for USB devices : 5.198ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Маршрутка Омской области
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/Main.unity'
+	Deserialize:            5.790 ms
+	Integration:            20.355 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       0.013 ms
+	Total Operation Time:   26.161 ms
+Unloading 449 unused Assets / (0.6 MB). Loaded Objects now: 1180.
+Memory consumption went from 242.0 MB to 241.4 MB.
+Total: 14.719700 ms (FindLiveObjects: 0.309900 ms CreateObjectMapping: 0.064000 ms MarkObjects: 13.485000 ms  DeleteObjects: 0.660000 ms)
+
+[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+[LAYOUT] About to save layout C:\Users\Teacher\Downloads\MarshrutkaUnity\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/Teacher/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+This project uses Input Manager, which is marked for deprecation. To manage input in your project, use the <a href="https://docs.unity3d.com/Packages/com.unity.inputsystem@latest">Input System package</a> instead.
+<RI> Initializing input.
+XInput1_3.dll not found. Trying XInput9_1_0.dll instead...
+<RI> Input initialized.
+[Project] Loading completed in 31.527 seconds
+	Project init time: 				26.968 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		4.419 seconds
+		Asset Database init time: 		1.249 seconds
+		Global illumination init time: 	0.008 seconds
+		Assemblies load time: 			4.179 seconds
+		Unity extensions init time: 	0.019 seconds
+		Asset Database refresh time: 	15.428 seconds
+	Scene opening time: 			3.641 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1796534478576,"processId":13764,"projectLoad":31.5270609,"projectInit":26.9684264,"templateInit":0.0,"packageManagerInit":4.4194418,"assetDatabaseInit":1.2490605,"globalIlluminationInit":0.0080631,"assembliesLoad":4.1793493,"unityExtensionsInit":0.018694,"assetDatabaseRefresh":15.4277727,"sceneOpening":3.640833}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1796534478576,"processId":13764,"editorVersion":"6000.6.12f1 (ab2f669eaf9f)","branch":"6000.6/respin/6000.6.12f1-9a7125b7478e","buildType":"Release","platform":"Windows"}
+Asset Pipeline Refresh (id=7b3551049416b054fa4c082b470cf0c7): Total: 0.096 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Created GICache directory at C:/Users/Teacher/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.030s, timestamps: [31.725 - 31.755]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "onedRxa_"... (expires: 2026-12-06T06:20:19Z)
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Curl error 42: Callback aborted
+'Assets/Scripts/MarshrutkaGame.Scene.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/MarshrutkaGame.Core.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/MarshrutkaGame.Hud.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Worker ready: AssetImportWorkerHW0 0
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.495 seconds
+Domain Reload Profiling: 3853ms
+	BeginReloadAssembly (932ms)
+		DisableScriptedObjects (334ms)
+		CreateAndSetChildDomain (224ms)
+	RebuildCommonClasses (27ms)
+	RebuildNativeTypeToScriptingClass (54ms)
+	initialDomainReloadingComplete (101ms)
+	LoadAllAssembliesAndSetupDomain (243ms)
+		LoadAssemblies (252ms)
+		TypeCache.Refresh (6ms)
+		AnalyzeDomain (6ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (2497ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (226ms)
+			ProcessInitializeOnLoadAttributes (120ms)
+			ProcessInitializeOnLoadMethodAttributes (187ms)
+			AfterProcessingInitializeOnLoad (18ms)
+		AwakeInstancesAfterBackupRestoration (1244ms)
+
+Asset Pipeline Refresh (id=a1fc889b4c9913a499533b047d41b8fa): Total: 4.159 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2619 ms
+		Asset DB Callback time: managed=67 ms, native=23 ms
+		Scripting: domain reloads=1, domain reload time=1443 ms, compile time=5 ms, other=0 ms
+		Project Asset Count: scripts=215, non-scripts=169
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.166ms
+	ApplyChangesToAssetFolders: 0.428ms
+	Collect global state as custom dependencies: 2.009ms
+	ProcessAssetsWithTransientArtifactChanges: 28.284ms
+	CategorizeAssets: 5.198ms
+	CompileScripts: 4.986ms
+	ImportOutOfDateAssets: 2500.619ms (2497.462ms without children)
+		UnloadImportedAssets: 2.616ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.122ms
+		ImportSchedulerStart: 0.405ms
+	PostProcessAllAssets: 85.816ms
+		PostProcessCallbackCreateDeferredMaterials 1.789ms
+		PostprocessAssetsUpdateCachedIcon 1.618ms
+		ShaderAssetModifiedCallback 0.865ms
+		RaytracingShaderImportPostprocess 0.815ms
+		ComputeShaderImportPostprocess 0.703ms
+		SpeedTreeImporter.PostprocessAllAssets 0.649ms
+		AssemblyValidation.PostprocessAllAssets 0.339ms
+		BlockShaderImporter.PostprocessAllAssets 0.323ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 0.319ms
+		MonoPostProcessAllAssets: 63.168ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 10.390ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 9.470ms
+			AssetPostprocessor.OnPostprocessAllAssets 9.221ms
+			AssetChangedListener.OnPostprocessAllAssets 3.816ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 2.416ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.236ms
+			SyncVS.PostprocessSyncProject 1.987ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.354ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.840ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.706ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.659ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.626ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.590ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.584ms
+			AssetEvents.OnPostprocessAllAssets 0.479ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.413ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.306ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.291ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.258ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.215ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.208ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.190ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.124ms
+	PostAssetChangesProfiler: 4.655ms
+	UnloadStreamsBegin: 3.250ms
+	GenerateScriptTypeHashes: 1.266ms
+	GenerateScriptTypeSerializationHashes: 2.550ms
+	Untracked: 1486.454ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.754 ms
+	Integration:            570.482 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.025 ms
+	Total Operation Time:   571.263 ms
+[Licensing::Client] Successfully resolved entitlement details
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+[Licensing::Client] Successfully resolved entitlement details
+TrimDiskCacheJob: Current cache size 0mb
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.729 ms
+	Integration:            25.148 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.022 ms
+	Total Operation Time:   25.902 ms
+Unloading 338 unused Assets / (17.4 MB). Loaded Objects now: 2207.
+Memory consumption went from 384.6 MB to 367.3 MB.
+Total: 28.969900 ms (FindLiveObjects: 0.487400 ms CreateObjectMapping: 0.038900 ms MarkObjects: 23.238900 ms  DeleteObjects: 4.905600 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Worker0] Imported GUID: 4707198e2be08f44682d1f2b957e111d - Path: Assets/Scripts/MarshrutkaGame.Hud.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '7f9fa0b431643edda854231b67c6f804') in 0.4526189 seconds
+[Worker0] Imported GUID: 4855452c4dcf8a443b95a94f7fe78bbd - Path: Assets/Scripts/MarshrutkaGame.Core.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '84d17d3ac4da1876013056582f494eb8') in 0.0097843 seconds
+[Worker0] Imported GUID: 02eb17057a116374a8cf8baec6017b83 - Path: Assets/Scripts/MarshrutkaGame.Scene.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6530bb5eadd3002891bd25df15f14950') in 0.0102578 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/Teacher/Downloads/MarshrutkaUnity
+Total cache size 2269168
+ExitCode: 0 Duration: 1s877ms
+[236/269    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[261/269    1s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\MarshrutkaGame.Hud.cs(164,13): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+[263/269    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 146 defines and 303 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[266/269    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 148 defines and 294 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[267/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[268/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (1.74 seconds), 6 items updated, 269 evaluated
+Total cache size after purge 2269168, took 00:00:00.0222447
+Assets\Scripts\MarshrutkaGame.Hud.cs(164,13): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+'Assets/Scripts/MarshrutkaGame.Scene.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.569 seconds
+Domain Reload Profiling: 3907ms
+	BeginReloadAssembly (919ms)
+		DisableScriptedObjects (290ms)
+		CreateAndSetChildDomain (190ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (45ms)
+	initialDomainReloadingComplete (83ms)
+	LoadAllAssembliesAndSetupDomain (266ms)
+		LoadAssemblies (237ms)
+		TypeCache.Refresh (10ms)
+		AnalyzeDomain (28ms)
+			BuildScriptInfoCaches (23ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (2572ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (322ms)
+			ProcessInitializeOnLoadAttributes (114ms)
+			ProcessInitializeOnLoadMethodAttributes (167ms)
+			AfterProcessingInitializeOnLoad (15ms)
+		AwakeInstancesAfterBackupRestoration (1219ms)
+
+Asset Pipeline Refresh (id=97922215bda66d448a949a760bfa4c98): Total: 6.727 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2693 ms
+		Asset DB Callback time: managed=88 ms, native=2 ms
+		Scripting: domain reloads=1, domain reload time=1411 ms, compile time=2531 ms, other=0 ms
+		Project Asset Count: scripts=215, non-scripts=169
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.437ms
+	ApplyChangesToAssetFolders: 0.463ms
+	Scan: 18.977ms
+	Collect global state as custom dependencies: 3.381ms
+	OnSourceAssetsModified: 1.911ms
+	CategorizeScriptCompilationAssets: 0.052ms
+	ProcessAssetsWithTransientArtifactChanges: 0.482ms
+	CategorizeAssets: 5.903ms
+	CompileScripts: 2530.793ms
+	ImportOutOfDateAssets: 2573.581ms (2572.614ms without children)
+		UnloadImportedAssets: 0.285ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.160ms
+		ImportSchedulerStart: 0.510ms
+	PostProcessAllAssets: 87.774ms
+		MonoPostProcessAllAssets: 86.876ms
+			AssetChangedListener.OnPostprocessAllAssets 14.943ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 13.802ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 13.420ms
+			AssetPostprocessor.OnPostprocessAllAssets 8.547ms
+			SyncVS.PostprocessSyncProject 2.530ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.257ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.206ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.058ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.204ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.855ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.709ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.608ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.435ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.401ms
+			AssetEvents.OnPostprocessAllAssets 0.378ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.349ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.339ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.317ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.313ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.310ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.280ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.220ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.135ms
+	PostAssetChangesProfiler: 0.823ms
+	GenerateScriptTypeHashes: 1.198ms
+	GenerateScriptTypeSerializationHashes: 2.443ms
+	Untracked: 1448.422ms
+
+[Licensing::Client] Successfully resolved entitlement details
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.082 seconds
+Domain Reload Profiling: 3088ms
+	BeginReloadAssembly (671ms)
+		DisableScriptedObjects (232ms)
+		CreateAndSetChildDomain (144ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (31ms)
+	initialDomainReloadingComplete (67ms)
+	LoadAllAssembliesAndSetupDomain (217ms)
+		LoadAssemblies (177ms)
+		TypeCache.Refresh (6ms)
+		AnalyzeDomain (6ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (2084ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (177ms)
+			ProcessInitializeOnLoadAttributes (95ms)
+			ProcessInitializeOnLoadMethodAttributes (156ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (1007ms)
+
+Asset Pipeline Refresh (id=9a4504bec8080084395402bab0bc7a4a): Total: 3.259 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2164 ms
+		Asset DB Callback time: managed=28 ms, native=0 ms
+		Scripting: domain reloads=1, domain reload time=1062 ms, compile time=3 ms, other=0 ms
+		Project Asset Count: scripts=215, non-scripts=169
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 2.871ms
+	ApplyChangesToAssetFolders: 0.359ms
+	Collect global state as custom dependencies: 1.570ms
+	CategorizeAssets: 4.777ms
+	CompileScripts: 3.441ms
+	ImportOutOfDateAssets: 2085.119ms (2084.300ms without children)
+		UnloadImportedAssets: 0.201ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.099ms
+		ImportSchedulerStart: 0.508ms
+	PostProcessAllAssets: 28.930ms
+		MonoPostProcessAllAssets: 28.924ms
+			AssetChangedListener.OnPostprocessAllAssets 14.943ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 13.420ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 9.610ms
+			AssetPostprocessor.OnPostprocessAllAssets 8.547ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.257ms
+			SyncVS.PostprocessSyncProject 1.660ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.332ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.204ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.855ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.709ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.608ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.555ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.469ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.401ms
+			AssetEvents.OnPostprocessAllAssets 0.378ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.339ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.313ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.310ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.280ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.220ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.203ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.193ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.166ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.062ms
+	GenerateScriptTypeHashes: 1.280ms
+	GenerateScriptTypeSerializationHashes: 2.581ms
+	Untracked: 1101.530ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.709 ms
+	Integration:            447.094 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.024 ms
+	Total Operation Time:   447.829 ms
+[Licensing::Client] Successfully resolved entitlement details
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.671 ms
+	Integration:            21.491 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.017 ms
+	Total Operation Time:   22.181 ms
+Unloading 3 unused Assets / (377.6 KB). Loaded Objects now: 2211.
+Memory consumption went from 376.9 MB to 376.5 MB.
+Total: 25.379400 ms (FindLiveObjects: 0.451400 ms CreateObjectMapping: 0.048600 ms MarkObjects: 24.569600 ms  DeleteObjects: 0.037300 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Worker0] Imported GUID: 02eb17057a116374a8cf8baec6017b83 - Path: Assets/Scripts/MarshrutkaGame.Scene.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8c4468b6df926b32a0cc8932113c2cb5') in 0.4006124 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/Teacher/Downloads/MarshrutkaUnity
+## Script Compilation Error for: Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+## CmdLine: "C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\DotNetSdk\dotnet.exe" exec "C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/DotNetSdk/sdk/8.0.318/Roslyn/bincore/csc.dll" /nostdlib /noconfig /shared "@Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp" "@Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp2"
+## Output:
+Assets\Scripts\MarshrutkaGame.Scene.cs(1139,10): error CS0111: Type 'MarshrutkaGame' already defines a member called 'UpdateAllObjects' with the same parameter types
+
+ExitCode: 3 Duration: 0s590ms
+[236/269    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[261/269    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+##### CommandLine
+"C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\DotNetSdk\dotnet.exe" exec "C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/DotNetSdk/sdk/8.0.318/Roslyn/bincore/csc.dll" /nostdlib /noconfig /shared "@Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp" "@Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp2"
+##### Contents of Library\Bee\artifacts\1900b0aE.dag\Assembly-CSharp.rsp
+-target:library
+-out:"Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll"
+-refout:"Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.ref.dll"
+-define:UNITY_6000_6_12
+-define:UNITY_6000_6
+-define:UNITY_6000
+-define:UNITY_5_3_OR_NEWER
+-define:UNITY_5_4_OR_NEWER
+-define:UNITY_5_5_OR_NEWER
+-define:UNITY_5_6_OR_NEWER
+-define:UNITY_2017_1_OR_NEWER
+-define:UNITY_2017_2_OR_NEWER
+-define:UNITY_2017_3_OR_NEWER
+-define:UNITY_2017_4_OR_NEWER
+-define:UNITY_2018_1_OR_NEWER
+-define:UNITY_2018_2_OR_NEWER
+-define:UNITY_2018_3_OR_NEWER
+-define:UNITY_2018_4_OR_NEWER
+-define:UNITY_2019_1_OR_NEWER
+-define:UNITY_2019_2_OR_NEWER
+-define:UNITY_2019_3_OR_NEWER
+-define:UNITY_2019_4_OR_NEWER
+-define:UNITY_2020_1_OR_NEWER
+-define:UNITY_2020_2_OR_NEWER
+-define:UNITY_2020_3_OR_NEWER
+-define:UNITY_2021_1_OR_NEWER
+-define:UNITY_2021_2_OR_NEWER
+-define:UNITY_2021_3_OR_NEWER
+-define:UNITY_2022_1_OR_NEWER
+-define:UNITY_2022_2_OR_NEWER
+-define:UNITY_2022_3_OR_NEWER
+-define:UNITY_2023_1_OR_NEWER
+-define:UNITY_2023_2_OR_NEWER
+-define:UNITY_2023_3_OR_NEWER
+-define:UNITY_6000_0_OR_NEWER
+-define:UNITY_6000_1_OR_NEWER
+-define:UNITY_6000_2_OR_NEWER
+-define:UNITY_6000_3_OR_NEWER
+-define:UNITY_6000_4_OR_NEWER
+-define:UNITY_6000_5_OR_NEWER
+-define:UNITY_6000_6_OR_NEWER
+-define:PLATFORM_ARCH_64
+-define:UNITY_64
+-define:UNITY_INCLUDE_TESTS
+-define:ENABLE_AR
+-define:ENABLE_AUDIO
+-define:ENABLE_AUDIO_SCRIPTABLE_PIPELINE
+-define:ENABLE_BURST
+-define:ENABLE_CACHING
+-define:ENABLE_CLOTH
+-define:ENABLE_EVENT_QUEUE
+-define:ENABLE_MICROPHONE
+-define:ENABLE_MULTIPLE_DISPLAYS
+-define:ENABLE_PHYSICS
+-define:ENABLE_TEXTURE_STREAMING
+-define:ENABLE_VIRTUALTEXTURING
+-define:ENABLE_LZMA
+-define:ENABLE_UNITYEVENTS
+-define:ENABLE_VR
+-define:ENABLE_WEBCAM
+-define:ENABLE_UNITYWEBREQUEST
+-define:ENABLE_WWW
+-define:ENABLE_CLOUD_SERVICES
+-define:ENABLE_CLOUD_SERVICES_ADS
+-define:ENABLE_CLOUD_SERVICES_USE_WEBREQUEST
+-define:ENABLE_UNITY_CONSENT
+-define:ENABLE_UNITY_CLOUD_IDENTIFIERS
+-define:ENABLE_CLOUD_SERVICES_CRASH_REPORTING
+-define:ENABLE_CLOUD_SERVICES_NATIVE_CRASH_REPORTING
+-define:ENABLE_CLOUD_SERVICES_PURCHASING
+-define:ENABLE_CLOUD_SERVICES_ANALYTICS
+-define:ENABLE_CLOUD_SERVICES_BUILD
+-define:ENABLE_EDITOR_GAME_SERVICES
+-define:ENABLE_UNITY_GAME_SERVICES_ANALYTICS_SUPPORT
+-define:ENABLE_CLOUD_LICENSE
+-define:ENABLE_EDITOR_HUB_LICENSE
+-define:ENABLE_WEBSOCKET_CLIENT
+-define:ENABLE_GENERATE_NATIVE_PLUGINS_FOR_ASSEMBLIES_API
+-define:ENABLE_DIRECTOR_AUDIO
+-define:ENABLE_DIRECTOR_TEXTURE
+-define:ENABLE_MANAGED_JOBS
+-define:ENABLE_MANAGED_TRANSFORM_JOBS
+-define:ENABLE_MANAGED_ANIMATION_JOBS
+-define:ENABLE_MANAGED_AUDIO_JOBS
+-define:ENABLE_MANAGED_UNITYTLS
+-define:INCLUDE_DYNAMIC_GI
+-define:ENABLE_SCRIPTING_GC_WBARRIERS
+-define:PLATFORM_SUPPORTS_MONO
+-define:RENDER_SOFTWARE_CURSOR
+-define:ENABLE_MARSHALLING_TESTS
+-define:ENABLE_VIDEO
+-define:ENABLE_NAVIGATION_OFFMESHLINK_TO_NAVMESHLINK
+-define:ENABLE_ACCELERATOR_CLIENT_DEBUGGING
+-define:ENABLE_ACCESSIBILITY_SCREEN_READER
+-define:TEXTCORE_1_0_OR_NEWER
+-define:EDITOR_ONLY_NAVMESH_BUILDER_DEPRECATED
+-define:INCLUDE_UNIFIED_RAYTRACING_COMPUTE_BACKEND
+-define:INCLUDE_UNIFIED_RAYTRACING_HARDWARE_BACKEND
+-define:PLATFORM_STANDALONE_WIN
+-define:PLATFORM_STANDALONE
+-define:UNITY_STANDALONE_WIN
+-define:UNITY_STANDALONE
+-define:ENABLE_RUNTIME_GI
+-define:ENABLE_MOVIES
+-define:ENABLE_NETWORK
+-define:ENABLE_NVIDIA
+-define:ENABLE_AMD
+-define:ENABLE_CRUNCH_TEXTURE_COMPRESSION
+-define:ENABLE_CLOUD_SERVICES_ENGINE_DIAGNOSTICS
+-define:ENABLE_OUT_OF_PROCESS_CRASH_HANDLER
+-define:ENABLE_CLUSTER_SYNC
+-define:ENABLE_CLUSTERINPUT
+-define:PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP
+-define:GFXDEVICE_WAITFOREVENT_MESSAGEPUMP
+-define:PLATFORM_USES_EXPLICIT_MEMORY_MANAGER_INITIALIZER
+-define:PLATFORM_SUPPORTS_WAIT_FOR_PRESENTATION
+-define:PLATFORM_SUPPORTS_SPLIT_GRAPHICS_JOBS
+-define:UNITY_SUPPORTS_GRAPHICS_API_VALIDATION
+-define:PLATFORM_USES_VULKAN_OLD_SWAPCHAIN
+-define:USE_READ_ASYNC_MANAGED_API
+-define:ENABLE_MONO
+-define:NET_STANDARD_2_0
+-define:NET_STANDARD
+-define:NET_STANDARD_2_1
+-define:NETSTANDARD
+-define:NETSTANDARD2_1
+-define:ENABLE_PROFILER
+-define:UNITY_INCLUDE_INSTRUMENTATION
+-define:DEBUG
+-define:TRACE
+-define:UNITY_ASSERTIONS
+-define:UNITY_ENABLE_CHECKS
+-define:UNITY_EDITOR
+-define:UNITY_EDITOR_64
+-define:UNITY_EDITOR_WIN
+-define:ENABLE_UNITY_COLLECTIONS_CHECKS
+-define:ENABLE_BURST_AOT
+-define:UNITY_TEAM_LICENSE
+-define:ENABLE_CUSTOM_RENDER_TEXTURE
+-define:ENABLE_DIRECTOR
+-define:ENABLE_LOCALIZATION
+-define:ENABLE_SPRITES
+-define:ENABLE_TERRAIN
+-define:ENABLE_TILEMAP
+-define:ENABLE_TIMELINE
+-define:ENABLE_LEGACY_INPUT_MANAGER
+-define:TEXTCORE_FONT_ENGINE_1_5_OR_NEWER
+-define:TEXTCORE_TEXT_ENGINE_1_5_OR_NEWER
+-define:TEXTCORE_FONT_ENGINE_1_6_OR_NEWER
+-define:CSHARP_7_OR_LATER
+-define:CSHARP_7_3_OR_NEWER
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/Microsoft.Bcl.AsyncInterfaces.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/Microsoft.Extensions.DependencyInjection.Abstractions.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/Microsoft.Extensions.Logging.Abstractions.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Collections.Immutable.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Diagnostics.DiagnosticSource.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.IO.Hashing.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Reflection.Metadata.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Runtime.CompilerServices.Unsafe.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Text.Encodings.Web.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Text.Json.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/Bootstrap/Unity.Scripting.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.AIModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.AccessibilityModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.AdaptivePerformanceModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.AnimationWindowModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.AssetComplianceModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.BuildAnalysisModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.BuildProfileModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.BurstModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.ClothModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.ContentLoadModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.CoreBusinessMetricsModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.CoreModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.DeviceSimulatorModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.DiagnosticsModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.EditorToolbarModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.EmbreeModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.GIModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.GenericRemoteModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.GraphToolkitModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.GraphViewModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.GraphicsStateCollectionSerializerModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.GridAndSnapModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.GridModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.HierarchyModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.LightingModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.MathematicsModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.MediaModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.MultiplayerModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.Physics2DModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.PhysicsCore2DModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.PhysicsModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.PlayModeModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.PresetsUIModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.ProjectAuditorModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.PropertiesModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.QuickInstallModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.QuickSearchModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.SafeModeModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.SceneTemplateModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.SceneViewModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.ShaderBuildSettingsModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.ShaderCompilationModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.ShaderFoundryModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.ShaderPreprocessorModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.SketchUpModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.SpriteMaskModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.SpriteShapeModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.SubstanceModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.SyntaxTreeModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.TerrainModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.TextCoreFontEngineModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.TextCoreTextEngineModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.TextRenderingModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.TilemapModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.TimelineFoundationModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.TreeModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.U2DModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIAutomationModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIBuilderModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIElementsModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIElementsSamplesModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIToolkitAuthoringModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.UmbraModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.UnityConnectModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.VFXModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.VectorGraphicsModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.VideoModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.XRModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEditor.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.AIModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.ARModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.AccessibilityModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.AdaptivePerformanceModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.AndroidJNIModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.AnimationModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.AssetBundleModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.AudioModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.BurstModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.ClothModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.ClusterInputModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.ClusterRendererModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.ContentLoadModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.CoreModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.CrashReportingModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.DSPGraphModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.DirectorModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.GIModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.GameCenterModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.GraphicsStateCollectionSerializerModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.GridModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.HierarchyCoreModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.HotReloadModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.IMGUIModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.IdentifiersModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.ImageConversionModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.InputForUIModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.InputLegacyModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.InputModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.InsightsModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.JSONSerializeModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.LocalizationModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.ManagedKernelModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.MarshallingModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.MathematicsModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.MultiplayerModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.ParticleSystemModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.PerformanceReportingModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.Physics2DModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.PhysicsBackendPhysXModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.PhysicsCore2DModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.PhysicsModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.PropertiesModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.RenderAs2DModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.ScreenCaptureModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.ScriptingModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.ShaderVariantAnalyticsModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.SpriteMaskModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.SpriteShapeModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.StreamingModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.SubstanceModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.SubsystemsModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.TLSModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.TerrainModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.TerrainPhysicsModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.TetgenModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.TextCoreFontEngineModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.TextCoreTextEngineModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.TextRenderingModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.TilemapModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.TimelineFoundationModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.U2DRuntimeModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.UIElementsModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.UIModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.UmbraModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityAnalyticsCommonModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityAnalyticsModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityConnectModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityConsentModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityCurlModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestAssetBundleModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestAudioModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestTextureModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestWWWModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.VFXModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.VectorGraphicsModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.VehiclesModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.VideoModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.VirtualTexturingModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.WindModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.XRModule.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed/UnityEngine/UnityEngine.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/Extensions/2.0.0/System.Runtime.InteropServices.WindowsRuntime.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.ComponentModel.Composition.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Core.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Data.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Drawing.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.IO.Compression.FileSystem.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Net.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Numerics.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Runtime.Serialization.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.ServiceModel.Web.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Transactions.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Web.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Windows.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Xml.Linq.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Xml.Serialization.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Xml.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/mscorlib.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/Microsoft.Win32.Primitives.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.AppContext.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Buffers.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.Concurrent.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.NonGeneric.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.Specialized.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.EventBasedAsync.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.Primitives.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.TypeConverter.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Console.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Data.Common.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Contracts.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Debug.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.FileVersionInfo.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Process.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.StackTrace.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.TextWriterTraceListener.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Tools.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.TraceSource.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Tracing.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Drawing.Primitives.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Dynamic.Runtime.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.Calendars.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.Extensions.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Compression.ZipFile.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Compression.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.DriveInfo.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.Primitives.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.Watcher.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.IsolatedStorage.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.MemoryMappedFiles.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Pipes.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.UnmanagedMemoryStream.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Expressions.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Parallel.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Queryable.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Memory.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Http.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.NameResolution.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.NetworkInformation.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Ping.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Primitives.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Requests.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Security.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Sockets.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.WebHeaderCollection.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.WebSockets.Client.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.WebSockets.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Numerics.Vectors.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ObjectModel.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.DispatchProxy.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.ILGeneration.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.Lightweight.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Extensions.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Primitives.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.Reader.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.ResourceManager.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.Writer.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.CompilerServices.VisualC.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Extensions.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Handles.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.InteropServices.RuntimeInformation.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.InteropServices.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Numerics.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Formatters.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Json.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Primitives.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Xml.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Claims.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Algorithms.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Csp.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Encoding.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Primitives.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.X509Certificates.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Principal.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.SecureString.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Text.Encoding.Extensions.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Text.Encoding.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Text.RegularExpressions.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Overlapped.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Tasks.Extensions.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Tasks.Parallel.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Tasks.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Thread.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.ThreadPool.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Timer.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ValueTuple.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.ReaderWriter.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XDocument.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XPath.XDocument.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XPath.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XmlDocument.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XmlSerializer.dll"
+-r:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/NetStandard/ref/2.1.0/netstandard.dll"
+-r:"Library/Bee/artifacts/1900b0aE.dag/Unity.InternalAPIEngineBridge.004.ref.dll"
+-r:"Library/Bee/artifacts/1900b0aE.dag/Unity.Multiplayer.Center.Common.ref.dll"
+-r:"Library/Bee/artifacts/1900b0aE.dag/Unity.Multiplayer.Center.Editor.ref.dll"
+-r:"Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.ref.dll"
+-r:"Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.ref.dll"
+-r:"Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.Analytics.ref.dll"
+-r:"Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.ref.dll"
+-r:"Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.ref.dll"
+-analyzer:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/analyzers/dotnet/roslyn4.0/cs/Microsoft.Extensions.Logging.Generators.dll"
+-analyzer:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/analyzers/dotnet/roslyn4.0/cs/System.Text.Json.SourceGeneration.dll"
+-analyzer:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Tools/BuildPipeline/Unity.Analyzers/Unity.Analyzers.Common.dll"
+-analyzer:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Tools/BuildPipeline/Unity.Analyzers/Unity.Analyzers.LongLiving.dll"
+-analyzer:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.Properties.SourceGenerator.dll"
+-analyzer:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.SourceGenerators.dll"
+-analyzer:"C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll"
+"Assets/Scripts/GameArt.cs"
+"Assets/Scripts/MarshrutkaGame.Core.cs"
+"Assets/Scripts/MarshrutkaGame.Hud.cs"
+"Assets/Scripts/MarshrutkaGame.Scene.cs"
+"Assets/Scripts/RouteData.cs"
+-langversion:9.0
+/deterministic
+/optimize+
+/debug:portable
+/nologo
+/RuntimeMetadataVersion:v4.0.30319
+/nowarn:0169
+/nowarn:0649
+/nowarn:0282
+/nowarn:1701
+/nowarn:1702
+/utf8output
+/preferreduilang:en-US
+/additionalfile:"Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.UnityAdditionalFile.txt"
+##### Custom Environment Variables
+DOTNET_HOST_PATH=C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\DotNetSdk\dotnet.exe
+DOTNET_MULTILEVEL_LOOKUP=0
+DOTNET_SYSTEM_GLOBALIZATION_USENLS=1
+##### ExitCode
+1
+##### Output
+Assets\Scripts\MarshrutkaGame.Scene.cs(1139,10): error CS0111: Type 'MarshrutkaGame' already defines a member called 'UpdateAllObjects' with the same parameter types
+*** Tundra build failed (0.49 seconds), 2 items updated, 269 evaluated
+Total cache size 2269168
+Total cache size after purge 2269168, took 00:00:00.0246632
+Assets\Scripts\MarshrutkaGame.Scene.cs(1139,10): error CS0111: Type 'MarshrutkaGame' already defines a member called 'UpdateAllObjects' with the same parameter types
+'Assets/Scripts/MarshrutkaGame.Core.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/MarshrutkaGame.Scene.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+
+Asset Pipeline Refresh (id=c71c0732b0403f244aeb39f5cf5555ba): Total: 0.941 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=60 ms
+		Asset DB Callback time: managed=50 ms, native=2 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=828 ms, other=0 ms
+		Project Asset Count: scripts=215, non-scripts=169
+		Asset File Changes: new=0, changed=3, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 2.477ms
+	ApplyChangesToAssetFolders: 0.335ms
+	Scan: 17.200ms
+	Collect global state as custom dependencies: 2.239ms
+	OnSourceAssetsModified: 1.480ms
+	CategorizeScriptCompilationAssets: 0.058ms
+	ProcessAssetsWithTransientArtifactChanges: 0.372ms
+	CategorizeAssets: 0.724ms
+	CompileScripts: 828.234ms
+	ImportOutOfDateAssets: 1.020ms (0.095ms without children)
+		UnloadImportedAssets: 0.210ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.090ms
+		ImportSchedulerStart: 0.620ms
+	PostProcessAllAssets: 50.372ms
+		PostProcessCallbackCreateDeferredMaterials 0.081ms
+		MonoPostProcessAllAssets: 49.336ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 17.580ms
+			AssetChangedListener.OnPostprocessAllAssets 10.307ms
+			AssetPostprocessor.OnPostprocessAllAssets 8.952ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.868ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 1.486ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.315ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.137ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.937ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.886ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.656ms
+			AssetEvents.OnPostprocessAllAssets 0.613ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.412ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.312ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.276ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.195ms
+			SyncVS.PostprocessSyncProject 0.054ms
+	PostAssetChangesProfiler: 0.420ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.053ms
+	UnloadStreamsBegin: 0.058ms
+	Untracked: 10.840ms
+
+[Worker0] Imported GUID: ead47de013e7e1844bee54298abd6ae7 - Path: Assets/Scripts/RouteData.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1994b1aca4a55f23217f7edf62d32d2f') in 0.0258459 seconds
+[Worker0] Imported GUID: 4855452c4dcf8a443b95a94f7fe78bbd - Path: Assets/Scripts/MarshrutkaGame.Core.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '322bd72d6f3bb74d445150fadb0ba616') in 0.0055001 seconds
+[Worker0] Imported GUID: 02eb17057a116374a8cf8baec6017b83 - Path: Assets/Scripts/MarshrutkaGame.Scene.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '53fe4779749d1f4551529c0268eecd23') in 0.011113 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/Teacher/Downloads/MarshrutkaUnity
+Total cache size 2269168
+Total cache size after purge 2269168, took 00:00:00.0079850
+Assets\Scripts\MarshrutkaGame.Hud.cs(164,13): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+ExitCode: 0 Duration: 1s844ms
+[236/269    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[261/269    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\MarshrutkaGame.Hud.cs(164,13): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+[262/269    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 148 defines and 294 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[263/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[264/269    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[265/269    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 146 defines and 303 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[266/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+[267/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[268/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (1.77 seconds), 9 items updated, 269 evaluated
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+'Assets/Scripts/MarshrutkaGame.Scene.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.757 seconds
+Domain Reload Profiling: 4088ms
+	BeginReloadAssembly (902ms)
+		DisableScriptedObjects (230ms)
+		CreateAndSetChildDomain (235ms)
+	RebuildCommonClasses (20ms)
+	RebuildNativeTypeToScriptingClass (45ms)
+	initialDomainReloadingComplete (88ms)
+	LoadAllAssembliesAndSetupDomain (275ms)
+		LoadAssemblies (228ms)
+		TypeCache.Refresh (10ms)
+		AnalyzeDomain (33ms)
+			BuildScriptInfoCaches (25ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (2759ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (315ms)
+			ProcessInitializeOnLoadAttributes (116ms)
+			ProcessInitializeOnLoadMethodAttributes (177ms)
+			AfterProcessingInitializeOnLoad (10ms)
+		AwakeInstancesAfterBackupRestoration (1171ms)
+
+Asset Pipeline Refresh (id=40440ed534eaf5a4c84229e5c5a343ba): Total: 6.725 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2857 ms
+		Asset DB Callback time: managed=96 ms, native=2 ms
+		Scripting: domain reloads=1, domain reload time=1409 ms, compile time=2360 ms, other=0 ms
+		Project Asset Count: scripts=215, non-scripts=169
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.794ms
+	ApplyChangesToAssetFolders: 0.493ms
+	Scan: 16.347ms
+	Collect global state as custom dependencies: 2.592ms
+	OnSourceAssetsModified: 0.109ms
+	ProcessAssetsWithTransientArtifactChanges: 0.550ms
+	CategorizeAssets: 5.438ms
+	CompileScripts: 2359.523ms
+	ImportOutOfDateAssets: 2760.325ms (2759.419ms without children)
+		UnloadImportedAssets: 0.223ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.127ms
+		ImportSchedulerStart: 0.541ms
+	PostProcessAllAssets: 96.934ms
+		MonoPostProcessAllAssets: 96.022ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 18.612ms
+			AssetChangedListener.OnPostprocessAllAssets 14.524ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 13.986ms
+			AssetPostprocessor.OnPostprocessAllAssets 8.940ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.764ms
+			SyncVS.PostprocessSyncProject 2.761ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.377ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.138ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.496ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.124ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.934ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.904ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.753ms
+			AssetEvents.OnPostprocessAllAssets 0.715ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.702ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.452ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.405ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.382ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.353ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.327ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.306ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.209ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.196ms
+	PostAssetChangesProfiler: 0.768ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.051ms
+	UnloadStreamsBegin: 4.275ms
+	GenerateScriptTypeHashes: 1.140ms
+	GenerateScriptTypeSerializationHashes: 2.332ms
+	Untracked: 1441.558ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Worker0] Imported GUID: 02eb17057a116374a8cf8baec6017b83 - Path: Assets/Scripts/MarshrutkaGame.Scene.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0849a8cb8cc873254d62cd78b564c045') in 0.3721397 seconds
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.042 seconds
+Domain Reload Profiling: 3043ms
+	BeginReloadAssembly (665ms)
+		DisableScriptedObjects (224ms)
+		CreateAndSetChildDomain (156ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (39ms)
+	initialDomainReloadingComplete (66ms)
+	LoadAllAssembliesAndSetupDomain (208ms)
+		LoadAssemblies (177ms)
+		TypeCache.Refresh (6ms)
+		AnalyzeDomain (7ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (2044ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (185ms)
+			ProcessInitializeOnLoadAttributes (93ms)
+			ProcessInitializeOnLoadMethodAttributes (150ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (997ms)
+
+Asset Pipeline Refresh (id=32a7e29c17e705e4197713e4874c1f1c): Total: 3.215 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2125 ms
+		Asset DB Callback time: managed=29 ms, native=0 ms
+		Scripting: domain reloads=1, domain reload time=1056 ms, compile time=3 ms, other=0 ms
+		Project Asset Count: scripts=215, non-scripts=169
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 2.994ms
+	ApplyChangesToAssetFolders: 0.365ms
+	Collect global state as custom dependencies: 1.842ms
+	CategorizeAssets: 3.872ms
+	CompileScripts: 3.411ms
+	ImportOutOfDateAssets: 2045.984ms (2045.062ms without children)
+		UnloadImportedAssets: 0.307ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.101ms
+		ImportSchedulerStart: 0.501ms
+	PostProcessAllAssets: 29.269ms
+		MonoPostProcessAllAssets: 29.263ms
+			AssetChangedListener.OnPostprocessAllAssets 14.524ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 13.986ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 9.856ms
+			AssetPostprocessor.OnPostprocessAllAssets 8.940ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.764ms
+			SyncVS.PostprocessSyncProject 1.634ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.537ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.496ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.124ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.934ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.904ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.718ms
+			AssetEvents.OnPostprocessAllAssets 0.715ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.702ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.537ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.452ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.353ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.327ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.324ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.306ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.209ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.208ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.172ms
+	GenerateScriptTypeHashes: 0.766ms
+	GenerateScriptTypeSerializationHashes: 1.602ms
+	Untracked: 1095.107ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.697 ms
+	Integration:            525.693 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.024 ms
+	Total Operation Time:   526.417 ms
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=95fb54c87e0375e45baaa864f47aaf5e): Total: 0.023 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.706 ms
+	Integration:            37.456 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.017 ms
+	Total Operation Time:   38.181 ms
+Unloading 5 unused Assets / (379.1 KB). Loaded Objects now: 2222.
+Memory consumption went from 387.7 MB to 387.3 MB.
+Total: 23.846700 ms (FindLiveObjects: 0.461900 ms CreateObjectMapping: 0.051500 ms MarkObjects: 22.904100 ms  DeleteObjects: 0.051300 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/Teacher/Downloads/MarshrutkaUnity
+ExitCode: 0 Duration: 1s447ms
+[236/269    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[261/269    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\MarshrutkaGame.Hud.cs(164,13): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+[262/269    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[263/269    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 148 defines and 294 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[264/269    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 146 defines and 303 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[265/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[266/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[267/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+[268/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (1.37 seconds), 9 items updated, 269 evaluated
+Total cache size 2269168
+Total cache size after purge 2269168, took 00:00:00.0231711
+Assets\Scripts\MarshrutkaGame.Hud.cs(164,13): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+'Assets/Scripts/MarshrutkaGame.Core.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/MarshrutkaGame.Scene.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: o (111) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: [ (91) to any virtual key
+GetVirtualKey: Could not map char: ] (93) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: V (86) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: i (105) to any virtual key
+GetVirtualKey: Could not map char: l (108) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: k (107) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: P (80) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: g (103) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: u (117) to any virtual key
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.125 seconds
+Domain Reload Profiling: 3251ms
+	BeginReloadAssembly (785ms)
+		DisableScriptedObjects (249ms)
+		CreateAndSetChildDomain (173ms)
+	RebuildCommonClasses (16ms)
+	RebuildNativeTypeToScriptingClass (33ms)
+	initialDomainReloadingComplete (66ms)
+	LoadAllAssembliesAndSetupDomain (226ms)
+		LoadAssemblies (193ms)
+		TypeCache.Refresh (8ms)
+		AnalyzeDomain (22ms)
+			BuildScriptInfoCaches (17ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (2126ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (260ms)
+			ProcessInitializeOnLoadAttributes (106ms)
+			ProcessInitializeOnLoadMethodAttributes (140ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (1002ms)
+
+Asset Pipeline Refresh (id=f21eb17e53ae3bb46bd66f2589cdf260): Total: 5.582 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2221 ms
+		Asset DB Callback time: managed=75 ms, native=2 ms
+		Scripting: domain reloads=1, domain reload time=1204 ms, compile time=2078 ms, other=0 ms
+		Project Asset Count: scripts=215, non-scripts=169
+		Asset File Changes: new=0, changed=2, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.064ms
+	InvokePackagesCallback: 4.102ms
+	ApplyChangesToAssetFolders: 0.469ms
+	Scan: 15.485ms
+	Collect global state as custom dependencies: 3.223ms
+	OnSourceAssetsModified: 1.425ms
+	CategorizeScriptCompilationAssets: 0.059ms
+	ProcessAssetsWithTransientArtifactChanges: 0.425ms
+	CategorizeAssets: 4.485ms
+	CompileScripts: 2078.028ms
+	ImportOutOfDateAssets: 2128.696ms (2126.718ms without children)
+		UnloadImportedAssets: 0.314ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.168ms
+		ImportSchedulerStart: 1.481ms
+	PostProcessAllAssets: 74.813ms
+		PostProcessCallbackCreateDeferredMaterials 0.082ms
+		MonoPostProcessAllAssets: 73.628ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 12.213ms
+			AssetChangedListener.OnPostprocessAllAssets 11.558ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 8.928ms
+			AssetPostprocessor.OnPostprocessAllAssets 5.543ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.524ms
+			SyncVS.PostprocessSyncProject 2.328ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.142ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.553ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.158ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.067ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.710ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.682ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.629ms
+			AssetEvents.OnPostprocessAllAssets 0.487ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.463ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.363ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.326ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.325ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.244ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.207ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.174ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.139ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.108ms
+	PostAssetChangesProfiler: 0.660ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.060ms
+	UnloadStreamsBegin: 0.054ms
+	GenerateScriptTypeHashes: 0.889ms
+	GenerateScriptTypeSerializationHashes: 1.824ms
+	Untracked: 1234.844ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Worker0] Imported GUID: 4855452c4dcf8a443b95a94f7fe78bbd - Path: Assets/Scripts/MarshrutkaGame.Core.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a141e9371e71c60f499bded233290135') in 0.2197564 seconds
+[Worker0] Imported GUID: 02eb17057a116374a8cf8baec6017b83 - Path: Assets/Scripts/MarshrutkaGame.Scene.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1e104ce9820fa4b71e8ccb205dea47d5') in 0.0031666 seconds
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.066 seconds
+Domain Reload Profiling: 3098ms
+	BeginReloadAssembly (682ms)
+		DisableScriptedObjects (234ms)
+		CreateAndSetChildDomain (152ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (32ms)
+	initialDomainReloadingComplete (72ms)
+	LoadAllAssembliesAndSetupDomain (227ms)
+		LoadAssemblies (194ms)
+		TypeCache.Refresh (6ms)
+		AnalyzeDomain (7ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (2069ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (188ms)
+			ProcessInitializeOnLoadAttributes (98ms)
+			ProcessInitializeOnLoadMethodAttributes (161ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (1007ms)
+
+Asset Pipeline Refresh (id=2f93510cf001c0b418768c96901745fb): Total: 3.268 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2151 ms
+		Asset DB Callback time: managed=30 ms, native=0 ms
+		Scripting: domain reloads=1, domain reload time=1081 ms, compile time=4 ms, other=0 ms
+		Project Asset Count: scripts=215, non-scripts=169
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 2.671ms
+	ApplyChangesToAssetFolders: 0.348ms
+	Collect global state as custom dependencies: 1.635ms
+	CategorizeAssets: 3.873ms
+	CompileScripts: 3.932ms
+	ImportOutOfDateAssets: 2069.988ms (2069.170ms without children)
+		UnloadImportedAssets: 0.306ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.102ms
+		ImportSchedulerStart: 0.398ms
+	PostProcessAllAssets: 30.768ms
+		MonoPostProcessAllAssets: 30.761ms
+			AssetChangedListener.OnPostprocessAllAssets 11.558ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 11.096ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 8.928ms
+			AssetPostprocessor.OnPostprocessAllAssets 5.543ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.142ms
+			SyncVS.PostprocessSyncProject 1.594ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.461ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.158ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.067ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.710ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.682ms
+			AssetEvents.OnPostprocessAllAssets 0.487ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.463ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.407ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.400ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.326ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.325ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.244ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.227ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.196ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.174ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.116ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.108ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.053ms
+	UnloadStreamsBegin: 0.055ms
+	GenerateScriptTypeHashes: 0.839ms
+	GenerateScriptTypeSerializationHashes: 1.786ms
+	Untracked: 1121.614ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.057 ms
+	Integration:            574.423 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       0.044 ms
+	Total Operation Time:   575.527 ms
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=4ffed139355507b43bd24eb3043a1f0a): Total: 0.029 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=98ffd683076b02346b6def2f4d685ad1): Total: 0.010 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=088aaf39aea9c0c4791570a63acedd27): Total: 0.004 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+'Assets/Scripts/MarshrutkaGame.Core.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/MarshrutkaGame.Scene.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Asset Pipeline Refresh (id=b2452119f39a35547a15e44ba14276ca): Total: 0.110 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/Teacher/Downloads/MarshrutkaUnity
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.906 ms
+	Integration:            27.049 ms
+	Integration of assets:  0.006 ms
+	Thread Wait Time:       0.032 ms
+	Total Operation Time:   27.992 ms
+Unloading 5 unused Assets / (0.8 MB). Loaded Objects now: 2226.
+Memory consumption went from 394.6 MB to 393.8 MB.
+Total: 26.937100 ms (FindLiveObjects: 0.458600 ms CreateObjectMapping: 0.032200 ms MarkObjects: 26.072200 ms  DeleteObjects: 0.044000 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Worker0] Imported GUID: ead47de013e7e1844bee54298abd6ae7 - Path: Assets/Scripts/RouteData.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'fe976fe439338a72d664ff35911c695e') in 0.5879446 seconds
+[Worker0] Imported GUID: 4855452c4dcf8a443b95a94f7fe78bbd - Path: Assets/Scripts/MarshrutkaGame.Core.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0f18176946be15a99f4b929644a23265') in 0.016754 seconds
+[Worker0] Imported GUID: 02eb17057a116374a8cf8baec6017b83 - Path: Assets/Scripts/MarshrutkaGame.Scene.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5d22ca39abc39ca08c09e2c1f3d06ad3') in 0.0600634 seconds
+ExitCode: 0 Duration: 8s784ms
+[236/269    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[BUSY       6s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+[261/269    6s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\MarshrutkaGame.Hud.cs(164,13): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+[262/269    1s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[263/269    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 146 defines and 303 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[264/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+[265/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[266/269    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 148 defines and 294 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[267/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[268/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (8.68 seconds), 9 items updated, 269 evaluated
+Total cache size 2269168
+Assets\Scripts\MarshrutkaGame.Hud.cs(164,13): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Total cache size after purge 2269168, took 00:00:00.0230182
+Reloading assemblies after finishing script compilation.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+'Assets/Scripts/MarshrutkaGame.Scene.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: o (111) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: [ (91) to any virtual key
+GetVirtualKey: Could not map char: ] (93) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: V (86) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: i (105) to any virtual key
+GetVirtualKey: Could not map char: l (108) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: k (107) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: P (80) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: g (103) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: u (117) to any virtual key
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.533 seconds
+Domain Reload Profiling: 5054ms
+	BeginReloadAssembly (1015ms)
+		DisableScriptedObjects (383ms)
+		CreateAndSetChildDomain (220ms)
+	RebuildCommonClasses (43ms)
+	RebuildNativeTypeToScriptingClass (54ms)
+	initialDomainReloadingComplete (119ms)
+	LoadAllAssembliesAndSetupDomain (288ms)
+		LoadAssemblies (250ms)
+		TypeCache.Refresh (10ms)
+		AnalyzeDomain (29ms)
+			BuildScriptInfoCaches (22ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (3535ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (504ms)
+			ProcessInitializeOnLoadAttributes (168ms)
+			ProcessInitializeOnLoadMethodAttributes (200ms)
+			AfterProcessingInitializeOnLoad (15ms)
+		AwakeInstancesAfterBackupRestoration (1025ms)
+
+Asset Pipeline Refresh (id=042644074ca6f114081b08895ac43f82): Total: 5.728 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3985 ms
+		Asset DB Callback time: managed=69 ms, native=2 ms
+		Scripting: domain reloads=1, domain reload time=1667 ms, compile time=4 ms, other=0 ms
+		Project Asset Count: scripts=215, non-scripts=169
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 9.314ms
+	ApplyChangesToAssetFolders: 0.355ms
+	Collect global state as custom dependencies: 2.810ms
+	ProcessAssetsWithTransientArtifactChanges: 0.376ms
+	CategorizeAssets: 3.909ms
+	CompileScripts: 3.657ms
+	ImportOutOfDateAssets: 3537.587ms (3535.289ms without children)
+		UnloadImportedAssets: 1.641ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.288ms
+		ImportSchedulerStart: 0.356ms
+	PostProcessAllAssets: 70.031ms
+		MonoPostProcessAllAssets: 69.124ms
+			AssetChangedListener.OnPostprocessAllAssets 11.854ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 10.699ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 10.110ms
+			AssetPostprocessor.OnPostprocessAllAssets 6.403ms
+			SyncVS.PostprocessSyncProject 2.320ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.285ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.131ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.446ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.984ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.802ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.685ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.685ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.602ms
+			AssetEvents.OnPostprocessAllAssets 0.543ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.507ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.470ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.285ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.279ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.225ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.212ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.197ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.157ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.128ms
+	PostAssetChangesProfiler: 0.756ms
+	GenerateScriptTypeHashes: 0.817ms
+	GenerateScriptTypeSerializationHashes: 1.654ms
+	Untracked: 1792.327ms
+
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=efc71b7781b45ee4ea275ee7298a94cc): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.134 seconds
+Domain Reload Profiling: 3392ms
+	BeginReloadAssembly (787ms)
+		DisableScriptedObjects (272ms)
+		CreateAndSetChildDomain (200ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (41ms)
+	initialDomainReloadingComplete (85ms)
+	LoadAllAssembliesAndSetupDomain (320ms)
+		LoadAssemblies (208ms)
+		TypeCache.Refresh (6ms)
+		AnalyzeDomain (8ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (2135ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (208ms)
+			ProcessInitializeOnLoadAttributes (96ms)
+			ProcessInitializeOnLoadMethodAttributes (144ms)
+			AfterProcessingInitializeOnLoad (10ms)
+		AwakeInstancesAfterBackupRestoration (969ms)
+
+Asset Pipeline Refresh (id=8fb32a5f2786cc044ab0f84283804193): Total: 3.595 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2234 ms
+		Asset DB Callback time: managed=28 ms, native=0 ms
+		Scripting: domain reloads=1, domain reload time=1326 ms, compile time=4 ms, other=0 ms
+		Project Asset Count: scripts=215, non-scripts=169
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 2.657ms
+	ApplyChangesToAssetFolders: 0.359ms
+	Collect global state as custom dependencies: 1.827ms
+	CategorizeAssets: 5.140ms
+	CompileScripts: 4.225ms
+	ImportOutOfDateAssets: 2136.909ms (2135.937ms without children)
+		UnloadImportedAssets: 0.303ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.117ms
+		ImportSchedulerStart: 0.541ms
+	PostProcessAllAssets: 28.828ms
+		MonoPostProcessAllAssets: 28.821ms
+			AssetChangedListener.OnPostprocessAllAssets 11.854ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 10.699ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 10.038ms
+			AssetPostprocessor.OnPostprocessAllAssets 6.403ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.131ms
+			SyncVS.PostprocessSyncProject 1.846ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.530ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.984ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.802ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.685ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.685ms
+			AssetEvents.OnPostprocessAllAssets 0.543ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.535ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.507ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.470ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.405ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.304ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.295ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.285ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.212ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.197ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.157ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.116ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.052ms
+	GenerateScriptTypeHashes: 0.861ms
+	GenerateScriptTypeSerializationHashes: 1.754ms
+	Untracked: 1378.120ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.801 ms
+	Integration:            606.543 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.024 ms
+	Total Operation Time:   607.370 ms
+[Licensing::Client] Successfully resolved entitlement details
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.773 ms
+	Integration:            24.079 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.023 ms
+	Total Operation Time:   24.877 ms
+Unloading 3 unused Assets / (474.6 KB). Loaded Objects now: 2230.
+Memory consumption went from 396.3 MB to 395.8 MB.
+Total: 25.618000 ms (FindLiveObjects: 0.464700 ms CreateObjectMapping: 0.031600 ms MarkObjects: 24.744200 ms  DeleteObjects: 0.047400 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Asset Pipeline Refresh (id=18a5c00daa8ba44469f8e264e491f5c5): Total: 0.035 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.101 seconds
+Domain Reload Profiling: 3183ms
+	BeginReloadAssembly (718ms)
+		DisableScriptedObjects (237ms)
+		CreateAndSetChildDomain (175ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (40ms)
+	initialDomainReloadingComplete (86ms)
+	LoadAllAssembliesAndSetupDomain (213ms)
+		LoadAssemblies (195ms)
+		TypeCache.Refresh (7ms)
+		AnalyzeDomain (6ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (2102ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (189ms)
+			ProcessInitializeOnLoadAttributes (93ms)
+			ProcessInitializeOnLoadMethodAttributes (155ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (1030ms)
+
+Asset Pipeline Refresh (id=b98911114bd44774f98a6e5ccc34f876): Total: 3.336 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2171 ms
+		Asset DB Callback time: managed=29 ms, native=0 ms
+		Scripting: domain reloads=1, domain reload time=1130 ms, compile time=4 ms, other=0 ms
+		Project Asset Count: scripts=215, non-scripts=169
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 2.365ms
+	ApplyChangesToAssetFolders: 0.265ms
+	Collect global state as custom dependencies: 1.413ms
+	CategorizeAssets: 4.063ms
+	CompileScripts: 3.851ms
+	ImportOutOfDateAssets: 2103.789ms (2102.837ms without children)
+		UnloadImportedAssets: 0.300ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.103ms
+		ImportSchedulerStart: 0.536ms
+	PostProcessAllAssets: 29.047ms
+		MonoPostProcessAllAssets: 29.042ms
+			AssetChangedListener.OnPostprocessAllAssets 11.854ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 10.699ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 10.699ms
+			AssetPostprocessor.OnPostprocessAllAssets 6.403ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.131ms
+			SyncVS.PostprocessSyncProject 1.930ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.712ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.984ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.802ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.685ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.685ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.660ms
+			AssetEvents.OnPostprocessAllAssets 0.543ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.507ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.470ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.408ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.302ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.285ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.218ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.212ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.197ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.169ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.157ms
+	GenerateScriptTypeHashes: 0.884ms
+	GenerateScriptTypeSerializationHashes: 1.837ms
+	Untracked: 1163.044ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.039 ms
+	Integration:            623.687 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.022 ms
+	Total Operation Time:   624.750 ms
+[Licensing::Client] Successfully resolved entitlement details
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.613 ms
+	Integration:            26.844 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.035 ms
+	Total Operation Time:   27.493 ms
+Unloading 2 unused Assets / (0.6 MB). Loaded Objects now: 2232.
+Memory consumption went from 395.9 MB to 395.3 MB.
+Total: 25.594400 ms (FindLiveObjects: 0.505100 ms CreateObjectMapping: 0.070700 ms MarkObjects: 24.661500 ms  DeleteObjects: 0.034900 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in 11.054 seconds
+Domain Reload Profiling: 12159ms
+	BeginReloadAssembly (644ms)
+		DisableScriptedObjects (176ms)
+		CreateAndSetChildDomain (185ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (48ms)
+	initialDomainReloadingComplete (90ms)
+	LoadAllAssembliesAndSetupDomain (302ms)
+		LoadAssemblies (181ms)
+		TypeCache.Refresh (8ms)
+		AnalyzeDomain (7ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (11057ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (5833ms)
+			ProcessInitializeOnLoadAttributes (437ms)
+			ProcessInitializeOnLoadMethodAttributes (486ms)
+			AfterProcessingInitializeOnLoad (52ms)
+			EditorAssembliesLoaded (9ms)
+		AwakeInstancesAfterBackupRestoration (3081ms)
+
+Asset Pipeline Refresh (id=c25dd93ca21b66f43b1e275ffc566971): Total: 12.433 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=11196 ms
+		Asset DB Callback time: managed=80 ms, native=0 ms
+		Scripting: domain reloads=1, domain reload time=1148 ms, compile time=7 ms, other=0 ms
+		Project Asset Count: scripts=215, non-scripts=169
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 2.864ms
+	ApplyChangesToAssetFolders: 0.331ms
+	Collect global state as custom dependencies: 2.110ms
+	ProcessAssetsWithTransientArtifactChanges: 0.055ms
+	CategorizeAssets: 8.491ms
+	CompileScripts: 6.929ms
+	ImportOutOfDateAssets: 11059.574ms (11058.183ms without children)
+		UnloadImportedAssets: 0.663ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.148ms
+		ImportSchedulerStart: 0.564ms
+	PostProcessAllAssets: 80.025ms
+		MonoPostProcessAllAssets: 80.015ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 43.365ms
+			AssetChangedListener.OnPostprocessAllAssets 11.854ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 10.699ms
+			AssetPostprocessor.OnPostprocessAllAssets 6.403ms
+			SyncVS.PostprocessSyncProject 6.042ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.131ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.658ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.984ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.802ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.708ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.685ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.685ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.615ms
+			AssetEvents.OnPostprocessAllAssets 0.543ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.536ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.507ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.470ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.322ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.285ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.212ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.197ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.162ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.157ms
+	GenerateScriptTypeHashes: 2.057ms
+	GenerateScriptTypeSerializationHashes: 4.055ms
+	Untracked: 1216.526ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.044 ms
+	Integration:            1209.311 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.023 ms
+	Total Operation Time:   1210.379 ms
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=180705969e1a5b348b1d7159dcb1d7e9): Total: 0.033 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=0914de69cb19e0b4388ef13f104df481): Total: 0.003 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.888 ms
+	Integration:            72.307 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.025 ms
+	Total Operation Time:   73.222 ms
+Unloading 2 unused Assets / (0.5 MB). Loaded Objects now: 2234.
+Memory consumption went from 398.9 MB to 398.4 MB.
+Total: 27.004800 ms (FindLiveObjects: 0.582600 ms CreateObjectMapping: 0.045400 ms MarkObjects: 25.972200 ms  DeleteObjects: 0.050900 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "pFlmtN5h"... (expires: 2026-12-06T08:20:02Z)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/Teacher/Downloads/MarshrutkaUnity
+ExitCode: 0 Duration: 5s336ms
+[236/269    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[261/269    4s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\MarshrutkaGame.Hud.cs(164,13): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+[263/269    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 146 defines and 303 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[266/269    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 148 defines and 294 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[267/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[268/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (5.25 seconds), 6 items updated, 269 evaluated
+Total cache size 2269168
+Total cache size after purge 2269168, took 00:00:00.0245715
+Assets\Scripts\MarshrutkaGame.Hud.cs(164,13): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+'Assets/Scripts/MarshrutkaGame.Scene.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: o (111) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: [ (91) to any virtual key
+GetVirtualKey: Could not map char: ] (93) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: V (86) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: i (105) to any virtual key
+GetVirtualKey: Could not map char: l (108) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: k (107) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: P (80) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: g (103) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: u (117) to any virtual key
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.129 seconds
+Domain Reload Profiling: 3256ms
+	BeginReloadAssembly (768ms)
+		DisableScriptedObjects (247ms)
+		CreateAndSetChildDomain (204ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (30ms)
+	initialDomainReloadingComplete (66ms)
+	LoadAllAssembliesAndSetupDomain (243ms)
+		LoadAssemblies (184ms)
+		TypeCache.Refresh (9ms)
+		AnalyzeDomain (24ms)
+			BuildScriptInfoCaches (19ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (2131ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			BeforeProcessingInitializeOnLoad (268ms)
+			ProcessInitializeOnLoadAttributes (100ms)
+			ProcessInitializeOnLoadMethodAttributes (155ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (960ms)
+
+Asset Pipeline Refresh (id=5fadfd07dfb5f7a4f9a2f11c30961dc8): Total: 9.440 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2221 ms
+		Asset DB Callback time: managed=77 ms, native=2 ms
+		Scripting: domain reloads=1, domain reload time=1194 ms, compile time=5944 ms, other=0 ms
+		Project Asset Count: scripts=215, non-scripts=169
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.394ms
+	ApplyChangesToAssetFolders: 0.432ms
+	Scan: 16.040ms
+	Collect global state as custom dependencies: 3.561ms
+	OnSourceAssetsModified: 1.506ms
+	ProcessAssetsWithTransientArtifactChanges: 0.441ms
+	CategorizeAssets: 5.725ms
+	CompileScripts: 5943.653ms
+	ImportOutOfDateAssets: 2132.280ms (2131.247ms without children)
+		UnloadImportedAssets: 0.316ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.137ms
+		ImportSchedulerStart: 0.562ms
+	PostProcessAllAssets: 76.954ms
+		MonoPostProcessAllAssets: 76.044ms
+			AssetChangedListener.OnPostprocessAllAssets 13.403ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 11.188ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 9.651ms
+			AssetPostprocessor.OnPostprocessAllAssets 5.756ms
+			SyncVS.PostprocessSyncProject 2.340ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.062ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.894ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.818ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.160ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.756ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.750ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.507ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.423ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.407ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.405ms
+			AssetEvents.OnPostprocessAllAssets 0.379ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.331ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.227ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.220ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.207ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.201ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.125ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.107ms
+	PostAssetChangesProfiler: 0.719ms
+	UnloadStreamsBegin: 0.051ms
+	GenerateScriptTypeHashes: 1.272ms
+	GenerateScriptTypeSerializationHashes: 2.569ms
+	Untracked: 1224.573ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Worker0] Imported GUID: 02eb17057a116374a8cf8baec6017b83 - Path: Assets/Scripts/MarshrutkaGame.Scene.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4295ec00aa21c98201f504f059b76682') in 0.400728 seconds
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.302 seconds
+Domain Reload Profiling: 3307ms
+	BeginReloadAssembly (679ms)
+		DisableScriptedObjects (231ms)
+		CreateAndSetChildDomain (155ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (31ms)
+	initialDomainReloadingComplete (70ms)
+	LoadAllAssembliesAndSetupDomain (204ms)
+		LoadAssemblies (182ms)
+		TypeCache.Refresh (6ms)
+		AnalyzeDomain (6ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (2304ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (196ms)
+			ProcessInitializeOnLoadAttributes (95ms)
+			ProcessInitializeOnLoadMethodAttributes (155ms)
+			AfterProcessingInitializeOnLoad (10ms)
+		AwakeInstancesAfterBackupRestoration (1202ms)
+
+Asset Pipeline Refresh (id=ad21cf4c02a5e344887b312ef145812c): Total: 3.499 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2392 ms
+		Asset DB Callback time: managed=40 ms, native=0 ms
+		Scripting: domain reloads=1, domain reload time=1058 ms, compile time=6 ms, other=0 ms
+		Project Asset Count: scripts=215, non-scripts=169
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 2.893ms
+	ApplyChangesToAssetFolders: 0.407ms
+	Collect global state as custom dependencies: 1.814ms
+	CategorizeAssets: 5.115ms
+	CompileScripts: 5.686ms
+	ImportOutOfDateAssets: 2305.950ms (2305.007ms without children)
+		UnloadImportedAssets: 0.286ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.124ms
+		ImportSchedulerStart: 0.517ms
+	PostProcessAllAssets: 40.993ms
+		MonoPostProcessAllAssets: 40.986ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 14.068ms
+			AssetChangedListener.OnPostprocessAllAssets 13.403ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 9.651ms
+			AssetPostprocessor.OnPostprocessAllAssets 5.756ms
+			SyncVS.PostprocessSyncProject 2.576ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.818ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.668ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.160ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.756ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.750ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.678ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.659ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.507ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.407ms
+			AssetEvents.OnPostprocessAllAssets 0.379ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.369ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.331ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.303ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.227ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.207ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.201ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.176ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.107ms
+	GenerateScriptTypeHashes: 1.147ms
+	GenerateScriptTypeSerializationHashes: 2.323ms
+	Untracked: 1099.330ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.956 ms
+	Integration:            774.037 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.015 ms
+	Total Operation Time:   775.011 ms
+[Licensing::Client] Successfully resolved entitlement details
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.683 ms
+	Integration:            30.468 ms
+	Integration of assets:  0.005 ms
+	Thread Wait Time:       0.019 ms
+	Total Operation Time:   31.174 ms
+Unloading 3 unused Assets / (0.7 MB). Loaded Objects now: 2238.
+Memory consumption went from 406.3 MB to 405.5 MB.
+Total: 26.502100 ms (FindLiveObjects: 0.499500 ms CreateObjectMapping: 0.033500 ms MarkObjects: 25.530000 ms  DeleteObjects: 0.043500 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/Teacher/Downloads/MarshrutkaUnity
+ExitCode: 0 Duration: 4s984ms
+[236/269    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[261/269    3s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\MarshrutkaGame.Hud.cs(164,13): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+[262/269    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[263/269    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 148 defines and 294 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[264/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[265/269    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 146 defines and 303 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[266/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[267/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+[268/269    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (4.89 seconds), 9 items updated, 269 evaluated
+Total cache size 2269168
+Total cache size after purge 2269168, took 00:00:00.0241911
+Assets\Scripts\MarshrutkaGame.Hud.cs(164,13): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+'Assets/Scripts/MarshrutkaGame.Core.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/MarshrutkaGame.Scene.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: o (111) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: [ (91) to any virtual key
+GetVirtualKey: Could not map char: ] (93) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: V (86) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: i (105) to any virtual key
+GetVirtualKey: Could not map char: l (108) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: k (107) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: P (80) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: g (103) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: u (117) to any virtual key
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.254 seconds
+Domain Reload Profiling: 3377ms
+	BeginReloadAssembly (766ms)
+		DisableScriptedObjects (231ms)
+		CreateAndSetChildDomain (187ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (32ms)
+	initialDomainReloadingComplete (66ms)
+	LoadAllAssembliesAndSetupDomain (240ms)
+		LoadAssemblies (182ms)
+		TypeCache.Refresh (9ms)
+		AnalyzeDomain (29ms)
+			BuildScriptInfoCaches (21ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (2255ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (268ms)
+			ProcessInitializeOnLoadAttributes (124ms)
+			ProcessInitializeOnLoadMethodAttributes (150ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (1014ms)
+
+Asset Pipeline Refresh (id=fcc8d7c573567b64fa3be00eaf97d0c5): Total: 9.259 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2354 ms
+		Asset DB Callback time: managed=84 ms, native=2 ms
+		Scripting: domain reloads=1, domain reload time=1193 ms, compile time=5623 ms, other=0 ms
+		Project Asset Count: scripts=215, non-scripts=169
+		Asset File Changes: new=0, changed=3, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.464ms
+	ApplyChangesToAssetFolders: 0.421ms
+	Scan: 15.652ms
+	Collect global state as custom dependencies: 4.636ms
+	OnSourceAssetsModified: 1.792ms
+	CategorizeScriptCompilationAssets: 0.082ms
+	ProcessAssetsWithTransientArtifactChanges: 0.467ms
+	CategorizeAssets: 5.497ms
+	CompileScripts: 5622.573ms
+	ImportOutOfDateAssets: 2256.587ms (2255.592ms without children)
+		UnloadImportedAssets: 0.311ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.149ms
+		ImportSchedulerStart: 0.522ms
+	PostProcessAllAssets: 84.220ms
+		PostProcessCallbackCreateDeferredMaterials 0.090ms
+		MonoPostProcessAllAssets: 83.069ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 13.561ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 13.088ms
+			AssetChangedListener.OnPostprocessAllAssets 12.824ms
+			AssetPostprocessor.OnPostprocessAllAssets 7.178ms
+			SyncVS.PostprocessSyncProject 2.215ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.111ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.042ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.516ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.850ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.795ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.773ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.739ms
+			AssetEvents.OnPostprocessAllAssets 0.628ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.583ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.450ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.377ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.363ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.361ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.314ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.289ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.276ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.185ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.111ms
+	PostAssetChangesProfiler: 0.692ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.050ms
+	UnloadStreamsBegin: 0.058ms
+	GenerateScriptTypeHashes: 1.214ms
+	GenerateScriptTypeSerializationHashes: 2.462ms
+	Untracked: 1222.962ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Worker0] Imported GUID: ead47de013e7e1844bee54298abd6ae7 - Path: Assets/Scripts/RouteData.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'fa78abb7562cc1e68a810866e99efe8e') in 0.1849837 seconds
+[Worker0] Imported GUID: 4855452c4dcf8a443b95a94f7fe78bbd - Path: Assets/Scripts/MarshrutkaGame.Core.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8ffc81179784931147bdc08297a8854a') in 0.0028528 seconds
+[Worker0] Imported GUID: 02eb17057a116374a8cf8baec6017b83 - Path: Assets/Scripts/MarshrutkaGame.Scene.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '79945652a2d46e81f849b63a0755abf4') in 0.0063867 seconds
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.056 seconds
+Domain Reload Profiling: 3087ms
+	BeginReloadAssembly (672ms)
+		DisableScriptedObjects (235ms)
+		CreateAndSetChildDomain (158ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (33ms)
+	initialDomainReloadingComplete (66ms)
+	LoadAllAssembliesAndSetupDomain (242ms)
+		LoadAssemblies (176ms)
+		TypeCache.Refresh (6ms)
+		AnalyzeDomain (5ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (2057ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (185ms)
+			ProcessInitializeOnLoadAttributes (95ms)
+			ProcessInitializeOnLoadMethodAttributes (153ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (1001ms)
+
+Asset Pipeline Refresh (id=07afbb10ddbb8874ba07fcfc8bf94b8e): Total: 3.255 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2141 ms
+		Asset DB Callback time: managed=26 ms, native=0 ms
+		Scripting: domain reloads=1, domain reload time=1082 ms, compile time=3 ms, other=0 ms
+		Project Asset Count: scripts=215, non-scripts=169
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 2.867ms
+	ApplyChangesToAssetFolders: 0.336ms
+	Collect global state as custom dependencies: 1.649ms
+	CategorizeAssets: 3.920ms
+	CompileScripts: 3.430ms
+	ImportOutOfDateAssets: 2058.512ms (2057.608ms without children)
+		UnloadImportedAssets: 0.348ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.126ms
+		ImportSchedulerStart: 0.416ms
+	PostProcessAllAssets: 26.724ms
+		MonoPostProcessAllAssets: 26.719ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 13.561ms
+			AssetChangedListener.OnPostprocessAllAssets 12.824ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 8.818ms
+			AssetPostprocessor.OnPostprocessAllAssets 7.178ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.042ms
+			SyncVS.PostprocessSyncProject 1.682ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.123ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.795ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.773ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.739ms
+			AssetEvents.OnPostprocessAllAssets 0.628ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.583ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.450ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.412ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.394ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.363ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.361ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.314ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.289ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.264ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.240ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.119ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.111ms
+	GenerateScriptTypeHashes: 0.801ms
+	GenerateScriptTypeSerializationHashes: 1.669ms
+	Untracked: 1123.244ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.729 ms
+	Integration:            698.774 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.028 ms
+	Total Operation Time:   699.533 ms
+[Licensing::Client] Successfully resolved entitlement details
+Scanning for USB devices : 6.647ms
+Scanning for USB devices : 7.084ms
+Asset Pipeline Refresh (id=51dc73abca746bd45861f30feea5ad5c): Total: 0.024 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+MonoPathRemapper: Attempts to remap: 33573; Successful remaps: 21088
+Serialized file version minimum: 22, current 23
+[LAYOUT] About to save layout C:\Users\Teacher\Downloads\MarshrutkaUnity\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/Teacher/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+'Assets/Scripts/MarshrutkaGame.Scene.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/MarshrutkaGame.Core.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/MarshrutkaGame.Hud.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Teacher-1.19.0-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Teacher-1.19.0 channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 00000000000034B0, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000003BD0, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000034B0, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000003BD0, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3352
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796539262524,"processId":13764,"allocatedMemory":14783544,"memoryLabels":[{"Default":184698},{"Permanent":15516},{"NewDelete":74673},{"Thread":4189632},{"Manager":18749},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":846628},{"Material":132},{"GfxDevice":55968},{"Animation":952},{"Audio":896},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":16704},{"Input":42840},{"JobScheduler":264},{"TextLib":11350},{"Mono":48},{"ScriptingNativeRuntime":1392024},{"BaseObject":57200},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":19269},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":2563711},{"StaticString":3808},{"Utility":2673394},{"Curl":48},{"PoolAlloc":2168},{"AI":80},{"TypeTree":681103},{"ScriptManager":107848},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":9744},{"WebRequest":14042},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"Camera":6929},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":960},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14536},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":267620},{"EditorUtility":275978},{"VersionControl":8},{"Undo":931},{"AssetDatabase":686706},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36145},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":220},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3606},{"Windowing":456},{"Licensing":1632},{"AssetReference":32},{"IPCStream":32}]}
